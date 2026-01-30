@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Cadastro Moderno</title>
+
+  <!-- Font Awesome: ícones nos inputs -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- CSS do site -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>Cadastro</h1>
+
+    <!-- Inputs com ícones ficam aqui, DENTRO da container -->
+    <div class="input-group">
+      <i class="fa-solid fa-user"></i>
+      <input type="text" id="nome" placeholder="Nome">
+    </div>
+
+    <div class="input-group">
+      <i class="fa-solid fa-envelope"></i>
+      <input type="email" id="email" placeholder="Email">
+    </div>
+
+    <div class="input-group">
+      <i class="fa-solid fa-lock"></i>
+      <input type="password" id="senha" placeholder="Senha">
+    </div>
+
+    <button onclick="cadastrar()">Cadastrar</button>
+
+    <p id="msg"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
